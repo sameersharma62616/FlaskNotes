@@ -1,0 +1,68 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+env/
+venv/
+.env
+ENV/
+VENV/
+.venv/
+*.egg
+*.egg-info/
+dist/
+build/
+*.manifest
+*.spec
+
+# ✅ Flask environment files
+.env
+*.env
+
+# ✅ Logs and Debug
+logs/
+*.log
+*.pid
+*.gz
+*.sqlite3
+instance/
+*.db
+
+# ✅ React / Node frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ✅ React build files
+dist/
+dist-ssr/
+build/
+*.local
+
+# ✅ Editor & OS-specific
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+Thumbs.db
+ehthumbs.db
+
+# ✅ Optional: coverage reports
+coverage/
+htmlcov/
+*.cover
+*.py,cover
+.hypothesis/
+.cache
+.pytest_cache/
+.tox/
